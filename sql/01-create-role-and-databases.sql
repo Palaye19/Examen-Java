@@ -1,0 +1,2 @@
+-- Fichier obsolète (ancienne version PostgreSQL).
+-- Utilisez sql/01-create-user-and-databases.sql. Vous pouvez supprimer ce fichier.

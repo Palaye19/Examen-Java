@@ -1,0 +1,29 @@
+# Secrets locaux : jamais suivis par Git
+.env
+.env.*
+!.env.example
+*.local.properties
+application-local.properties
+
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+nbproject/
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Journaux et exports réseau (peuvent contenir des tokens)
+*.log
+logs/
+*.har

@@ -1,0 +1,15 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="TpRestApi (premier ADMIN - bootstrap)" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="sn.isep.tprest.TpRestApiApplication" />
+    <module name="tp-rest-api" />
+    <option name="VM_PARAMETERS" value="-Dspring.profiles.active=tp,bootstrap" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <envs>
+      <env name="BOOTSTRAP_ADMIN_NAME" value="Admin TP" />
+      <env name="BOOTSTRAP_ADMIN_EMAIL" value="admin.tp@example.com" />
+    </envs>
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
